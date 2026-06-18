@@ -1,0 +1,95 @@
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+.card {
+  width: 100% !important; /* override inline width: 18rem on all screens */
+}
+
+/* ── Small phones (max 576px) ── */
+@media (max-width: 576px) {
+  /* Shrink brand name so it fits next to the hamburger */
+  .navbar-brand {
+    font-size: 1.3rem !important;
+  }
+
+  /* Stack product cards into a single column */
+  .row.align-items-stretch {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .row.align-items-stretch .col {
+    width: 100%;
+    max-width: 360px;
+    margin-bottom: 1.25rem;
+  }
+
+  /* Stack about section image above text */
+  #about-us ~ .container .row {
+    flex-direction: column;
+  }
+
+  #about-us ~ .container .col {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+
+  /* Reduce about text size on small screens */
+  #about-us ~ .container .fs-4 {
+    font-size: 1rem !important;
+  }
+
+  /* Tighten section headings */
+  h2 {
+    font-size: 1.4rem;
+  }
+}
+
+/* ── Tablets (577px – 768px) ── */
+@media (min-width: 577px) and (max-width: 768px) {
+  /* Show 2 cards per row */
+  .row.align-items-stretch .col {
+    width: 50%;
+    flex: 0 0 50%;
+    max-width: 50%;
+    margin-bottom: 1.25rem;
+  }
+
+  /* Stack about section */
+  #about-us ~ .container .row {
+    flex-direction: column;
+  }
+
+  #about-us ~ .container .col {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+}
+
+/* ── Large tablets / small laptops (769px – 991px) ── */
+@media (min-width: 769px) and (max-width: 991px) {
+  /* Show 2 cards per row with breathing room */
+  .row.align-items-stretch .col {
+    width: 50%;
+    flex: 0 0 50%;
+    max-width: 50%;
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* ── Desktop (992px and above) ── */
+@media (min-width: 992px) {
+  /* All 4 cards in one row */
+  .row.align-items-stretch .col {
+    flex: 1;
+    margin-bottom: 0;
+  }
+
+  /* About section side by side */
+  #about-us ~ .container .row {
+    flex-direction: row;
+    align-items: center;
+  }
+}
